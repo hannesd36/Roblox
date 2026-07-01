@@ -1,0 +1,13 @@
+{
+  "luau-lsp.platform.type": "roblox",
+  "luau-lsp.completion.imports.enabled": true,
+  "luau-lsp.types.robloxSecurityLevel": "PluginSecurity",
+  "[luau]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "JohnnyMorganz.luau-lsp"
+  },
+  "files.associations": {
+    "*.luau": "luau",
+    "*.lua": "luau"
+  }
+}
