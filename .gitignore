@@ -1,3 +1,11 @@
-.DS_Store
+# Project place file
+/GrowAPlushie.rbxlx
 *.rbxl
 *.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+.DS_Store
+sourcemap.json
